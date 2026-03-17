@@ -1,0 +1,12 @@
+{
+  "priority_topics": [
+    "Claude Code & Clawbot: Autonomous PC Assistant Architecture",
+    "Systemic Autophagy: Advanced Log Analysis for Self-Healing AI",
+    "Apple Silicon Performance Optimization: RAM & VRAM Efficiency (8GB M2)",
+    "Transformer Architecture Deep Dive",
+    "Self-Correction in AI Reasoning Chains",
+    "Recursive Debugging and Auto-Patching Strategies"
+  ],
+  "auto_detect_deficiencies": true,
+  "allow_self_rewrite": true
+}

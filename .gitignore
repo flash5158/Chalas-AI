@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project specific
+.bot_pid
+.vram_lock
+data/knowledge/web_cache/
+input/
+output/
+ia-local/logs/
+ia-local/.bot_pid
+ia-local/.vram_lock

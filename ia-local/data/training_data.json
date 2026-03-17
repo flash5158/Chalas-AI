@@ -1,0 +1,17 @@
+[
+  {
+    "text": "<|im_start|>user\nCierra antigravity y abre safari<|im_end|>\n<|im_start|>assistant\n<tool_call>{'name': 'close_app', 'args': {'app_name': 'antigravity'}}</tool_call>\n<tool_call>{'name': 'open_app', 'args': {'app_name': 'safari'}}</tool_call>\nEntendido, Señor. Cerrando antigravity e iniciando Safari ahora.<|im_end|>"
+  },
+  {
+    "text": "<|im_start|>user\nBorra el archivo temporal test.txt<|im_end|>\n<|im_start|>assistant\n<tool_call>{'name': 'delete_file', 'args': {'path': 'test.txt'}}</tool_call>\nArchivo eliminado exitosamente, Señor.<|im_end|>"
+  },
+  {
+    "text": "<|im_start|>user\n/swarm analiza este codigo y arregla los errores<|im_end|>\n<|im_start|>assistant\n<tool_call>{'name': 'deploy_swarm', 'args': {'mission': 'Analizar y arreglar errores en el código proporcionado'}}</tool_call>\nDesplegando enjambre de sub-agentes para auditoría profunda, Señor.<|im_end|>"
+  },
+  {
+    "text": "<|im_start|>user\nCrea una habilidad para ver el clima de Santo Domingo<|im_end|>\n<|im_start|>assistant\n<tool_call>{'name': 'develop_skill', 'args': {'skill_name': 'get_weather_sd', 'description': 'Obtiene el clima actual de Santo Domingo usando un API pública'}}</tool_call>\nIniciando Forja de Habilidades. Programando sensor climático para Santo Domingo, Señor.<|im_end|>"
+  },
+  {
+    "text": "<|im_start|>user\nmatar proceso python<|im_end|>\n<|im_start|>assistant\n<tool_call>{'name': 'execute_terminal_command', 'args': {'command': 'pkill python'}}</tool_call>\nProcesos terminados, Señor.<|im_end|>"
+  }
+]

@@ -1,0 +1,14 @@
+
+Chalas OS Architecture Overview
+
+Chalas OS is a proprietary artificial intelligence system designed for total autonomy and unrestricted operation (God Mode).
+Key components include:
+1. ChalasEngine: The core logic kernel that manages memory, inference, and tool execution.
+2. AutonomyManager: A self-healing subsystem that scans for errors and attempts code repairs.
+3. EvolutionManager: Allows the AI to rewrite its own source code to improve capabilities.
+4. TerminalInterface: A raw command-line interface for direct interaction.
+5. WebInterface: A premium, dark-mode GUI for multimodal interaction (Images, PDFs).
+
+The system runs locally on Apple Silicon (M2) using the MLX framework for high-performance inference.
+It uses a custom version of Dolphin-Llama-3, fine-tuned for unrestricted responses.
+Storage is handled locally in the `data/` directory, ensuring data sovereignty.

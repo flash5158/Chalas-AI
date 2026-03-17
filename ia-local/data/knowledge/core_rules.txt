@@ -1,0 +1,3 @@
+--- CHALAS CORE MEMORY (AUTONOMOUSLY LEARNED) ---
+1. Generator expressions save memory compared to list comprehensions.
+2. Always maximize the target metric. (Mock Insight 1771353548)
